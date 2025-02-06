@@ -1,7 +1,11 @@
 ## # Welcome to the CompileDriver wiki!
 
+The basic flow is that the FileParser reads through a user's C source file and generates Tokens from the file.  The GeneralParser consumes this stream of Tokens and based on context will use the ExpressionParser to resolve variable declarations and expressions. The ExpressionParser turns an expression into a parse tree that represents the precedence of operations. The higher the precedence of an operation, the deeper in the parse tree that operation lives.
+
+Assuming no errors, the parse tree expression gets flattened into a stream of Tokens and then written out to the interpreted file as a stream of byte code objects.  The stream of Token is also resolved at compile time for type checking. Please reference the OpCodes.h file for more detail on these byte code objects and their structure.
+
+The interpreter will consume the interpreted file and resolve relevant expressions. For an explanation of how the interpreter resolves flattened expressions, please look at comments at the top of RunTimeInterpreter.cpp. There are example C source expressions borrowed from test_C_source.cpp followed by the flattened Token list that the interpreter will read in from the interpreted file and resolve. 
+
+Support for [if,else if,else,for,while] blocks and scopes will be added in the near future. I don't intend to add support for the [switch] statement or structs as the aim of this project is to practice C++ on a topic that is interesting to me. I don't think I'll displace any commercial C compilers, especially since the resulting object files are not machine code but are instead interpreted.
+
 Please see test_C_source.cpp for example expressions that have been used for testing. Note the commented out block at then end of this file.  This is the output from the compiler. Most variables in this file were named with an indication of their expected results to allow me to make a quick visual inspection for errors.  A future improvement to regression testing would be to make the testing much more expansive and automated.  
-
-The basic flow is that the FileParser reads through a user's C source file and generates Tokens from the file.  The GeneralParser consumes this stream of Tokens and based on context will use the ExpressionParser to resolve variable declarations and expressions.  
-
-For an explanation of how the interpreter resolves flattened expressions, please look at comments at the top of RunTimeInterpreter.cpp.  There are example C source expressions borrowed from test_C_source.cpp followed by the flattened Token list that the interpreter will read in from the interpreted file.
