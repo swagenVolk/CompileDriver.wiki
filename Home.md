@@ -24,48 +24,4 @@ Please see ./testCSrcFiles/shallow_test.c for example expressions that have been
 ## Data Types
 
 ## Operators And Precedence
-Operators shown below in precedence order, each contained in []. 
-Operators on the same line have the same precedence level.
-
-For operators with duplicate source symbols, a "=>" will show the unambiguous internal symbol
-Additional operator attribute info contained in ().
-
-[++ => 1+ (POSTFIX)][-- => 1- (POSTFIX)]
-[++ => +1 (PREFIX)] [-- => -1 (PREFIX)] [+ => +U (UNARY)]   [- => -U (UNARY)]   [!]  [~]  
-[*]  [/]  [%]  
-[+ => B+ (BINARY)]  [- => B- (BINARY)]  
-[<<] [>>] 
-[<]  [<=] [>]  [>=] 
-[==] [!=] 
-[&]  
-[^]  
-[|]  
-[&&] 
-[||] 
-[?]  
-[:]  
-[=]  [+=] [-=] [*=] [/=] [%=] [<<=][>>=][&=] [^=] [|=] 
-[;]  
-
-Operator precedence gives everybody rules on what order to do things in.
-Operator precedence example expression
-(3 * 4 + 12 / 6)
-
-What if we ignored precedence and just went left-to-right?
-3 * 4 -> [12]; 12 + 12 -> [24]; 24 / 6 -> [4]
-Gives us a final result of [4]
-
-What if we ignored precedence and just went right-to-left?
-6 /12 -> [0.5]; 0.5 + 4 -> [4.5]; 4.5 * 3 -> [13.5]
-Gives us a final result of [13.5]
-
-Referencing the operator precedence above, [*] and [/] are at the same level.
-Their relative ordering is now decided on a left-to right basis
-The [+] operator has the lowest precedence in this example, and will be executed last
-3 * 4 -> [12] gets resolved 1st, and reduces the expression to: 
-12 + 12 / 6
-12 / 6 -> [2] gets resolved 2nd, and reduces the expression to: 
-12 + 2
-Expression evaluates to [14]
-
-Use parentheses to force a preferred ordering and provide clarity if needed.
+Please open [opr8rs_and_precedence](https://github.com/swagenVolk/CompileDriver/blob/main/opr8rs_and_precedence.txt) in a new window as a reference when reviewing output files that show details on the inner workings of how the compiler and interpreter handle expressions that are not included in variable declaration statements (e.g. int16 sumNumber = 12 + 3;)
