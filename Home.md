@@ -49,4 +49,4 @@ Please see ./testCSrcFiles/shallow_test.c for example expressions that have been
 
 
 ## Operators And Precedence
-Please open [opr8rs_and_precedence](https://github.com/swagenVolk/CompileDriver/blob/main/opr8rs_and_precedence.txt) in a new window as a reference when reviewing output files that show details on the inner workings of how the compiler and interpreter handle expressions that are not included in variable declaration statements (e.g. int16 sumNumber = 12 + 3;)
+Please open [opr8rs_and_precedence](https://github.com/swagenVolk/CompileDriver/blob/main/opr8rs_and_precedence.txt) in a new window as a reference when reviewing output files that show details of how the compiler and interpreter handle expressions internally. Note that expressions that are part of variable declaration statements (e.g. int16 sumNumber = 12 + 3;) are not logged.
