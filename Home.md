@@ -22,18 +22,30 @@ I don't intend to add support for the [switch] statement or structs as the aim o
 Please see ./testCSrcFiles/shallow_test.c for example expressions that have been used for testing. Note the commented out block at then end of this file.  This is the output from the compiler & interpreter. Most variables in this file were named with an indication of their expected results to allow me to make a quick visual inspection for errors.  A future improvement to regression testing would be to make the testing much more expansive and automated.  
 
 ## Data Types
-bool     - Boolean variable that holds either [true] or [false]
-uint8    - Unsigned 8-bit integer that holds values in the range of [0..255] or [0x0..0xFF]
-uint16   - Unsigned 16-bit integer that holds values in the range of [0..65535] or [0x0..0xFFFF]
-uint32   - Unsigned 32-bit integer that holds values in the range of [0..4294967295] or [0x0..0xFFFFFFFF]
-uint64   - Unsigned 64-bit integer that holds values in the range of [0..2^64-1 (18446744073709551615)] or [0x0..0xFFFFFFFFFFFFFFFF]
-int8     - Signed 8-bit integer that holds values in the range of [-128..127]
-int16    - Signed 16-bit integer that holds values in the range of [-32768..32767]
-int32    - Signed 32-bit integer that holds values in the range of [-2147483648..2147483647]
-int64    - Signed 64-bit integer that holds values in the range of [-(2^63)..((2^63)-1)]
-double   - Signed floating point number. Not supported yet.
-string   - Holds a string of characters, e.g. string shouSugiBanDescr = "Japanese art of wood burning for preservation and aesthetics";
-datetime - String value that is interpreted as a date and time. Not supported yet.
+**bool**     - Boolean variable that holds either [true] or [false]
+
+**uint8**    - Unsigned 8-bit integer that holds values in the range of [0..255] or [0x0..0xFF]
+
+**uint16**   - Unsigned 16-bit integer that holds values in the range of [0..65535] or [0x0..0xFFFF]
+
+**uint32**   - Unsigned 32-bit integer that holds values in the range of [0..4294967295] or [0x0..0xFFFFFFFF]
+
+**uint64**   - Unsigned 64-bit integer that holds values in the range of [0..2^64-1 (18446744073709551615)] or [0x0..0xFFFFFFFFFFFFFFFF]
+
+**int8**     - Signed 8-bit integer that holds values in the range of [-128..127]
+
+**int16**    - Signed 16-bit integer that holds values in the range of [-32768..32767]
+
+**int32**    - Signed 32-bit integer that holds values in the range of [-2147483648..2147483647]
+
+**int64**    - Signed 64-bit integer that holds values in the range of [-(2^63)..((2^63)-1)]
+
+**double**   - Signed floating point number. Not supported yet.
+
+**string**   - Holds a string of characters, e.g. string shouSugiBanDescr = "Japanese art of wood burning for preservation and aesthetics";
+
+**datetime** - String value that is interpreted as a date and time. Not supported yet.
+
 
 
 ## Operators And Precedence
