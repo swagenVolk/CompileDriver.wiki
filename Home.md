@@ -24,21 +24,21 @@ Please see ./testCSrcFiles/shallow_test.c for example expressions that have been
 ## Data Types
 **bool**     - Boolean variable that holds either [true] or [false]
 
-**uint8**    - Unsigned 8-bit integer that holds values in the range of [0..255] or [0x0..0xFF]
+**uint8**    - Unsigned 8-bit integer with value range [0..255] or [0x0..0xFF]
 
-**uint16**   - Unsigned 16-bit integer that holds values in the range of [0..65535] or [0x0..0xFFFF]
+**uint16**   - Unsigned 16-bit integer with value range [0..65535] or [0x0..0xFFFF]
 
-**uint32**   - Unsigned 32-bit integer that holds values in the range of [0..4294967295] or [0x0..0xFFFFFFFF]
+**uint32**   - Unsigned 32-bit integer with value range [0..4294967295] or [0x0..0xFFFFFFFF]
 
-**uint64**   - Unsigned 64-bit integer that holds values in the range of [0..2^64-1 (18446744073709551615)] or [0x0..0xFFFFFFFFFFFFFFFF]
+**uint64**   - Unsigned 64-bit integer with value range [0..2^64-1 (18446744073709551615)] or [0x0..0xFFFFFFFFFFFFFFFF]
 
-**int8**     - Signed 8-bit integer that holds values in the range of [-128..127]
+**int8**     - Signed 8-bit integer with value range [-128..127]
 
-**int16**    - Signed 16-bit integer that holds values in the range of [-32768..32767]
+**int16**    - Signed 16-bit integer with value range [-32768..32767]
 
-**int32**    - Signed 32-bit integer that holds values in the range of [-2147483648..2147483647]
+**int32**    - Signed 32-bit integer with value range [-2147483648..2147483647]
 
-**int64**    - Signed 64-bit integer that holds values in the range of [-(2^63)..((2^63)-1)]
+**int64**    - Signed 64-bit integer with value range [-(2^63)..((2^63)-1)]
 
 **double**   - Signed floating point number. Not supported yet.
 
