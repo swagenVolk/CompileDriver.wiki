@@ -19,7 +19,7 @@ Support for [for], [while] blocks, the break statement and scopes will be added 
 I don't intend to add support for the [switch] statement or structs as the aim of this project is to practice C++ on a topic that is interesting to me. I don't think I'll displace any commercial C compilers, especially since the resulting object files are not machine code but are instead interpreted.
 
 ## Example Test Source
-Please see ./testCSrcFiles/shallow_test.c for example expressions that have been used for testing. Note the commented out block at then end of this file.  This is the output from the compiler & interpreter. Most variables in this file were named with an indication of their expected results to allow me to make a quick visual inspection for errors.  A future improvement to regression testing would be to make the testing much more expansive and automated.  
+Please see the ./testCSrcFiles directory for example *.c source files that have been used for testing, and their corresponding *.output file that contains output from the compiler & interpreter. For more detail of how the compiler and interpreter work "under the hood", please take a look at the file whose names start with "illustrate_".  I recommend opening each file in a pair in a separate window. For ./testCSrcFiles/shallow_test.c, most variables in this file were named with an indication of their expected results to allow me to make a quick visual inspection for errors.  Future testing improvements will incorporate the use of some kind of print() or printLine() system call to allow for pattern matching on strings like "FAILURE" in output files, along with many more tests and automation.
 
 ## Data Types
 **bool**     - Boolean variable that holds either [true] or [false]
@@ -46,6 +46,24 @@ Please see ./testCSrcFiles/shallow_test.c for example expressions that have been
 
 **datetime** - String value that is interpreted as a date and time. Not supported yet.
 
+## Reserved Words
+**break**  - Break statement causes execution to jump out of the most immediate containing for or while loop.
+
+**else**   - Logic construct without any conditional. If an else statement is reached, the corresponding code block is executed.
+
+**false**  - Used by bool variables or expressions that resolve to a boolean value
+
+**for**    - Loop construct with 3 parts in the definition: Initialization, conditional check, alteration done at end of each loop iteration
+
+**if**     - Logic construct with conditional in definition. If conditional is true, the corresponding code block is executed.
+
+**return** - Used to return flow control from a function or procedure back to the caller.
+
+**true**   - Used by bool variables or expressions that resolve to a boolean value
+
+**void**   - Indicates a function or procedure has no value to return to the caller.
+
+**while**  - Loop construct with conditional expression in definition. Loop continues until conditional is false or a break statement is executed
 
 
 ## Operators And Precedence
