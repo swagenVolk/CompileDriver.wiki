@@ -68,3 +68,8 @@ Please see the ./testCSrcFiles directory for example *.c source files that have 
 
 ## Operators And Precedence
 Please open [opr8rs_and_precedence](https://github.com/swagenVolk/CompileDriver/blob/main/opr8rs_and_precedence.txt) in a new window as a reference when reviewing output files that show details of how the compiler and interpreter handle expressions internally. Note that expressions that are part of variable declaration statements (e.g. int16 sumNumber = 12 + 3;) are not logged.
+
+## My Environment
+Linux (Ubuntu 24.04.2 LTS)
+
+VSCodium version 1.97.2
