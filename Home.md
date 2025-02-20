@@ -10,13 +10,22 @@ Assuming no errors, the parse tree expression gets recursively flattened into a 
 The interpreter will consume the interpreted file and resolve relevant expressions. For an explanation of how the interpreter resolves flattened expressions, please look at comments at the top of RunTimeInterpreter.cpp. There are example C source expressions borrowed from ./testCSrcFiles/shallow_test.c followed by the flattened Token list that the interpreter will read in from the interpreted file and resolve. 
 
 ## Recently Added
+Example C files and their corresponding captured output to show more detailed info on how the compiler and interpreter work under the hood.
 Support for [if],[else if] and [else] blocks was recently added and initial testing has been done with ./testCSrcFiles/if_blocks_test.c.
 
 ## Coming Soon
+Much needed improvement on displaying the compiled parse tree in the illustrate_*.out files
+
 More testing for the [if],[else if] and [else] blocks.
-Example C files and their corresponding captured output to show more detailed info on how the compiler and interpreter work under the hood.
+
 Support for [for], [while] blocks, the break statement and scopes will be added in the near future. 
+
 I don't intend to add support for the [switch] statement or structs as the aim of this project is to practice C++ on a topic that is interesting to me. I don't think I'll displace any commercial C compilers, especially since the resulting object files are not machine code but are instead interpreted.
+
+## Coming Later
+System print() function to enable better flow visibility and improved regression testing (e.g. failure keywords to search for in .out files)
+
+Arrays - at least 1-dimensional, but it would be interesting to support higher dimensions for the user while the internal representation would probably still be 1-dimensional.
 
 ## Example Test Source
 Please see the ./testCSrcFiles directory for example *.c source files that have been used for testing, and their corresponding *.output file that contains output from the compiler & interpreter. For more detail of how the compiler and interpreter work "under the hood", please take a look at files whose names start with "illustrate_".  I recommend opening each file in a pair in a separate window. For ./testCSrcFiles/shallow_test.c, most variables in this file were named with an indication of their expected results to allow me to make a quick visual inspection for errors.  Future testing improvements will incorporate the use of some kind of print() or printLine() system call to allow for pattern matching on strings like "FAILURE" in output files, along with many more tests and automation.
