@@ -29,7 +29,7 @@ System print() function to enable better flow visibility and improved regression
 Arrays - at least 1-dimensional, but it would be interesting to support higher dimensions for the user while the internal representation would probably still be 1-dimensional.
 
 ## Example Test Source
-Please see the ./testCSrcFiles directory for example \*.c source files that have been used for testing, and their corresponding \*.out file. Output files with names starting with \"illustrate_\" contain output from the compiler & interpreter for some \"under the hood\" details. The contents of the illustrate_\*.c file are small and get copied over to the corresponding illustrate_\*.out file for reference. For ./testCSrcFiles/shallow_test.c, most variables in this file were named with an indication of their expected results to allow me to make a quick visual inspection for errors.  
+Please see the ./testCSrcFiles directory for example \*.c source files that have been used for testing, and their corresponding \*.out file. Output files with names starting with \"illustrate_\" contain output from the compiler & interpreter for some \"under the hood\" details. The contents of the illustrate_\*.c file are small and get copied over to the corresponding illustrate_\*.out file for reference. The illustrate_literals1.out file is the simplest example and is the best to start with. For ./testCSrcFiles/shallow_test.c, most variables in this file were named with an indication of their expected results to allow me to make a quick visual inspection for errors.  
 
 ## Data Types
 **bool**     - Boolean variable that holds either [true] or [false]
