@@ -24,12 +24,12 @@ Support for [for], [while] blocks, the break statement and scopes will be added 
 I don't intend to add support for the [switch] statement or structs as the aim of this project is to practice C++ on a topic that is interesting to me. I don't think I'll displace any commercial C compilers, especially since the resulting object files are not machine code but are instead interpreted.
 
 ## Coming Later
-System print() function to enable better flow visibility and improved regression testing (e.g. failure keywords to search for in .out files)
+System print() function to enable better flow visibility and improved regression testing. This will allow for pattern matching on strings like "FAILURE" in output files, enabling better testing automation.
 
 Arrays - at least 1-dimensional, but it would be interesting to support higher dimensions for the user while the internal representation would probably still be 1-dimensional.
 
 ## Example Test Source
-Please see the ./testCSrcFiles directory for example *.c source files that have been used for testing, and their corresponding *.output file that contains output from the compiler & interpreter. For more detail of how the compiler and interpreter work "under the hood", please take a look at files whose names start with "illustrate_".  I recommend opening each file in a pair in a separate window. For ./testCSrcFiles/shallow_test.c, most variables in this file were named with an indication of their expected results to allow me to make a quick visual inspection for errors.  Future testing improvements will incorporate the use of some kind of print() or printLine() system call to allow for pattern matching on strings like "FAILURE" in output files, along with many more tests and automation.
+Please see the ./testCSrcFiles directory for example *.c source files that have been used for testing, and their corresponding *.output file that contains output from the compiler & interpreter. For more detail of how the compiler and interpreter work "under the hood", please take a look at files whose names start with "illustrate_".  I recommend opening each file in a pair in a separate window. For ./testCSrcFiles/shallow_test.c, most variables in this file were named with an indication of their expected results to allow me to make a quick visual inspection for errors.  
 
 ## Data Types
 **bool**     - Boolean variable that holds either [true] or [false]
