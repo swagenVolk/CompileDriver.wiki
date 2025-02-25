@@ -7,7 +7,13 @@ The basic flow is that the FileParser reads through a user's C source file and g
 
 Assuming no errors, the parse tree expression gets recursively flattened into a stream of Tokens and then written out to the interpreted file as a stream of byte code objects. Please reference the OpCodes.h file for more detail on these byte code objects and their structure. The stream of Tokens is also resolved to a single result Token at compile time for type checking. This is because many operations can occur which change the data type before the result is assigned to a user defined variable, and it's better to catch this kind of error earlier at compile time than execution|interpretation time.
 
-The interpreter will consume the interpreted file and resolve relevant expressions. For an explanation of how the interpreter resolves flattened expressions, please look at comments at the top of RunTimeInterpreter.cpp. There are example C source expressions borrowed from [./testCSrcFiles/shallow_test.c](https://github.com/swagenVolk/CompileDriver/blob/main/testCSrcFiles/shallow_test.c) followed by the flattened Token list that the interpreter will read in from the interpreted file and resolve. 
+The interpreter will consume the interpreted file and resolve relevant expressions. For an explanation of how the interpreter resolves flattened expressions, please look at comments at the top of [RunTimeInterpreter.cpp](https://github.com/swagenVolk/CompileDriver/blob/main/RunTimeInterpreter.cpp). There are example C source expressions borrowed from [./testCSrcFiles/shallow_test.c](https://github.com/swagenVolk/CompileDriver/blob/main/testCSrcFiles/shallow_test.c) followed by the flattened Token list that the interpreter will read in from the interpreted file and resolve. 
+
+## Operators And Precedence
+Please open [Operators_Precedence.txt](https://github.com/swagenVolk/CompileDriver/blob/main/doc/Operators_Precedence.txt) in a new window as a reference when reviewing output files that show details of how the compiler and interpreter handle expressions internally. Note that expressions that are part of variable declaration statements (e.g. int16 sumNumber = 12 + 3;) are not logged.
+
+## Parse Trees
+The compiler uses parse trees for internal representation of an expression and to maintain ordering of operations inside the expression as dictated by the source code. For more detail, please reference [ParseTreePrimer.txt](https://github.com/swagenVolk/CompileDriver/blob/main/doc/ParseTreePrimer.txt) 
 
 ## Recently Added
 Example C files and their corresponding captured output to show more detailed info on how the compiler and interpreter work under the hood.
@@ -74,10 +80,6 @@ Please see the [testCSrcFiles](https://github.com/swagenVolk/CompileDriver/tree/
 **void**   - Indicates a function or procedure has no value to return to the caller.
 
 **while**  - Loop construct with conditional expression in definition. Loop continues until conditional is false or a break statement is executed
-
-
-## Operators And Precedence
-Please open [opr8rs_and_precedence](https://github.com/swagenVolk/CompileDriver/blob/main/opr8rs_and_precedence.txt) in a new window as a reference when reviewing output files that show details of how the compiler and interpreter handle expressions internally. Note that expressions that are part of variable declaration statements (e.g. int16 sumNumber = 12 + 3;) are not logged.
 
 ## My Environment
 Linux (Ubuntu 24.04.2 LTS)
