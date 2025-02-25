@@ -23,7 +23,7 @@ Much needed improvement on displaying the compiled parse tree in the illustrate_
 
 Example C files and their corresponding captured output to show more detailed info on how the compiler and interpreter work under the hood.
 
-Support for [if],[else if] and [else] blocks was recently added and initial testing has been done with [./testCSrcFiles/if_blocks_test.c](https://github.com/swagenVolk/CompileDriver/blob/main/testCSrcFiles/if_blocks_test.c).
+Support for [if],[else if] and [else] blocks was recently added and initial testing has been done with [if_blocks_test.c](https://github.com/swagenVolk/CompileDriver/blob/main/testCSrcFiles/if_blocks_test.c).
 
 ## Coming Soon
 Fine tuning the compiled parse trees displayed in the illustrate_*.out files
