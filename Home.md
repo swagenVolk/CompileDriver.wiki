@@ -7,12 +7,12 @@ The basic flow is that the FileParser reads through a user's C source file and g
 
 Assuming no errors, the parse tree expression gets recursively flattened into a stream of Tokens and then written out to the interpreted file as a stream of byte code objects. Please reference the OpCodes.h file for more detail on these byte code objects and their structure. The stream of Tokens is also resolved to a single result Token at compile time for type checking. This is because many operations can occur which change the data type before the result is assigned to a user defined variable, and it's better to catch this kind of error earlier at compile time than execution|interpretation time.
 
-The interpreter will consume the interpreted file and resolve relevant expressions. For an explanation of how the interpreter resolves flattened expressions, please look at comments at the top of RunTimeInterpreter.cpp. There are example C source expressions borrowed from ./testCSrcFiles/shallow_test.c followed by the flattened Token list that the interpreter will read in from the interpreted file and resolve. 
+The interpreter will consume the interpreted file and resolve relevant expressions. For an explanation of how the interpreter resolves flattened expressions, please look at comments at the top of RunTimeInterpreter.cpp. There are example C source expressions borrowed from [./testCSrcFiles/shallow_test.c](https://github.com/swagenVolk/CompileDriver/blob/main/testCSrcFiles/shallow_test.c) followed by the flattened Token list that the interpreter will read in from the interpreted file and resolve. 
 
 ## Recently Added
 Example C files and their corresponding captured output to show more detailed info on how the compiler and interpreter work under the hood.
 
-Support for [if],[else if] and [else] blocks was recently added and initial testing has been done with ./testCSrcFiles/if_blocks_test.c.
+Support for [if],[else if] and [else] blocks was recently added and initial testing has been done with [./testCSrcFiles/if_blocks_test.c](https://github.com/swagenVolk/CompileDriver/blob/main/testCSrcFiles/if_blocks_test.c).
 
 ## Coming Soon
 Much needed improvement on displaying the compiled parse tree in the illustrate_*.out files
@@ -29,7 +29,7 @@ System print() function to enable better flow visibility and improved regression
 Arrays - at least 1-dimensional, but it would be interesting to support higher dimensions for the user while the internal representation would probably still be 1-dimensional.
 
 ## Example Test Source
-Please see the ./testCSrcFiles directory for example \*.c source files that have been used for testing, and their corresponding \*.out file. Output files with names starting with \"illustrate_\" contain output from the compiler & interpreter for some \"under the hood\" details. The contents of the illustrate_\*.c file are small and get copied over to the corresponding illustrate_\*.out file for reference. The illustrate_literals1.out file is the simplest example and is the best to start with. For ./testCSrcFiles/shallow_test.c, most variables in this file were named with an indication of their expected results to allow me to make a quick visual inspection for errors.  
+Please see the [testCSrcFiles](https://github.com/swagenVolk/CompileDriver/tree/main/testCSrcFiles) directory for example \*.c source files that have been used for testing, and their corresponding \*.out file. Output files with names starting with \"illustrate_\" contain output from the compiler & interpreter for some \"under the hood\" details. The contents of the illustrate_\*.c file are small and get copied over to the corresponding illustrate_\*.out file for reference. The illustrate_literals1.out file is the simplest example and is the best to start with. For ./testCSrcFiles/shallow_test.c, most variables in this file were named with an indication of their expected results to allow me to make a quick visual inspection for errors.  
 
 ## Data Types
 **bool**     - Boolean variable that holds either [true] or [false]
